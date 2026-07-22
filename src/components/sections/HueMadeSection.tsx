@@ -1,29 +1,25 @@
 import Link from "next/link";
-import Image from "next/image";
 
 const products = [
   {
     name: "Justlog",
-    tagline: "AI money tracker app — smart finance for modern life",
+    tagline: "AI-powered money tracker. Smart finance for modern life.",
     status: "Live",
-    image: "/projects/justlog.png",
-    bg: "#0f0f0f",
+    accent: "#7c3aed",
     href: "/products",
   },
   {
     name: "Paintora",
-    tagline: "AI-powered creative canvas for everyone",
+    tagline: "An AI creative canvas that turns imagination into art.",
     status: "Beta",
-    image: null,
-    bg: "#2a1f3d",
+    accent: "#fa9173",
     href: "/products",
   },
   {
     name: "Howztrip",
-    tagline: "Smart travel planning, beautifully designed",
+    tagline: "Smart travel planning, beautifully designed for explorers.",
     status: "Coming Soon",
-    image: null,
-    bg: "#0f2318",
+    accent: "#4db8ff",
     href: "/products",
   },
 ];
@@ -33,7 +29,7 @@ export default function HueMadeSection() {
     <section className="px-8 md:px-14 xl:px-20 py-20 md:py-28">
 
       {/* Header */}
-      <div className="flex items-end justify-between mb-10">
+      <div className="flex items-end justify-between mb-12">
         <div>
           <h2
             className="font-black uppercase text-[#2d2e38]"
@@ -57,57 +53,52 @@ export default function HueMadeSection() {
         </Link>
       </div>
 
-      {/* 3 product cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+      {/* Products — horizontal list */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-px" style={{ background: "rgba(45,46,56,0.08)" }}>
         {products.map((p) => (
           <Link
             key={p.name}
             href={p.href}
-            className="group flex flex-col"
-            style={{ textDecoration: "none" }}
+            className="group flex flex-col justify-between p-8 md:p-10 hover:bg-[rgba(45,46,56,0.025)] transition-colors"
+            style={{ background: "#fffef9" }}
           >
-            {/* Image box */}
-            <div
-              className="relative overflow-hidden w-full mb-4"
-              style={{ aspectRatio: "4/3", background: p.bg }}
-            >
-              {p.image && (
-                <Image
-                  src={p.image}
-                  alt={p.name}
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  sizes="30vw"
-                />
-              )}
-              {/* Status badge */}
+            <div>
+              {/* Status */}
               <span
-                className="absolute top-4 left-4 text-[10px] font-semibold uppercase tracking-[0.12em] px-3 py-1"
+                className="inline-block text-[10px] font-semibold uppercase tracking-[0.12em] px-2.5 py-1 mb-6"
                 style={{
-                  background: "rgba(255,254,249,0.12)",
-                  color: "rgba(255,254,249,0.7)",
-                  border: "1px solid rgba(255,254,249,0.18)",
+                  background: `${p.accent}18`,
+                  color: p.accent,
                   borderRadius: 99,
                   fontFamily: "var(--font-geist-sans)",
                 }}
               >
                 {p.status}
               </span>
+
+              {/* Name */}
+              <p
+                className="font-black text-[#2d2e38] mb-3"
+                style={{ fontSize: "clamp(24px, 2.2vw, 36px)", fontFamily: "var(--font-geist-sans)", letterSpacing: "-0.02em", lineHeight: 1 }}
+              >
+                {p.name}
+              </p>
+
+              {/* Tagline */}
+              <p
+                style={{ fontSize: "clamp(13px, 1vw, 15px)", color: "rgba(45,46,56,0.45)", fontFamily: "var(--font-geist-sans)", lineHeight: 1.6 }}
+              >
+                {p.tagline}
+              </p>
             </div>
 
-            {/* Text */}
-            <p
-              className="font-semibold text-[#2d2e38] group-hover:text-[#fa9173] transition-colors duration-200"
-              style={{ fontSize: "clamp(16px, 1.3vw, 20px)", fontFamily: "var(--font-geist-sans)" }}
+            {/* Arrow */}
+            <span
+              className="mt-8 text-[rgba(45,46,56,0.2)] group-hover:text-[#2d2e38] transition-colors"
+              style={{ fontSize: 20 }}
             >
-              {p.name}
-            </p>
-            <p
-              className="mt-1"
-              style={{ fontSize: "clamp(12px, 0.9vw, 13px)", color: "rgba(45,46,56,0.45)", fontFamily: "var(--font-geist-sans)" }}
-            >
-              {p.tagline}
-            </p>
+              →
+            </span>
           </Link>
         ))}
       </div>
