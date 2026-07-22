@@ -2,6 +2,7 @@ import Link from "next/link";
 
 export default function SprintNowBanner() {
   return (
+    <div className="px-8 md:px-14 xl:px-20 py-6 md:py-8">
     <Link
       href="/sprint-now"
       className="group block w-full"
@@ -59,5 +60,6 @@ export default function SprintNowBanner() {
 
       </div>
     </Link>
+    </div>
   );
 }
