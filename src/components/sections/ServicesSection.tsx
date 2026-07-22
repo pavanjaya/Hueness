@@ -5,11 +5,6 @@ import { useState } from "react";
 
 const services = [
   {
-    title: "Branding",
-    href: "/design",
-    desc: "Brand identity, visual systems, packaging and guidelines — everything that makes your brand recognisable, consistent and memorable.",
-  },
-  {
     title: "Digital Experience",
     href: "/design",
     desc: "UX/UI design, web design and digital product design — crafting experiences that feel intuitive and look exceptional.",
@@ -23,6 +18,11 @@ const services = [
     title: "Products",
     href: "/tech",
     desc: "We partner with founders and businesses to design, engineer and launch digital products from zero to one.",
+  },
+  {
+    title: "Branding",
+    href: "/design",
+    desc: "Brand identity, visual systems, packaging and guidelines — everything that makes your brand recognisable, consistent and memorable.",
   },
   {
     title: "Marketing",

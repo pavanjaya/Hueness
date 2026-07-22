@@ -8,10 +8,6 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 
 const services = {
-  Branding: {
-    href: "/design",
-    items: ["Brand Identity", "Visual Systems", "Packaging Design", "Brand Guidelines", "Art Direction"],
-  },
   "Digital Experience": {
     href: "/design",
     items: ["UX / UI Design", "Web Design", "Product Design", "Design Systems", "Motion Design"],
@@ -23,6 +19,10 @@ const services = {
   Products: {
     href: "/tech",
     items: ["MVP Development", "Product Strategy", "Zero to One Builds", "SaaS Products", "AI-Powered Apps"],
+  },
+  Branding: {
+    href: "/design",
+    items: ["Brand Identity", "Visual Systems", "Packaging Design", "Brand Guidelines", "Art Direction"],
   },
   Marketing: {
     href: "/marketing",
