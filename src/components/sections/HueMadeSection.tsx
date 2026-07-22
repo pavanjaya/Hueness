@@ -90,7 +90,7 @@ export default function HueMadeSection() {
             className="text-[#2d2e38] hover:text-[#fa9173] transition-colors"
             style={{ fontSize: "14px", fontFamily: "var(--font-serif)", fontStyle: "italic" }}
           >
-            Explore HueMade →
+            Explore HueMade
           </Link>
         </div>
 
