@@ -3,7 +3,6 @@ import RevealOnScroll from "@/components/ui/RevealOnScroll";
 
 const stats = [
   { value: 8,   suffix: "+", label: "Years of\nexperience" },
-  { value: 50,  suffix: "+", label: "Brands\nbuilt" },
   { value: 5,   suffix: "",  label: "Integrated\nServices" },
   { value: 200, suffix: "+", label: "Clients\nserved" },
 ];
