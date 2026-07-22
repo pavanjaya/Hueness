@@ -16,7 +16,7 @@ export default function SprintNowBanner() {
             className="font-semibold uppercase mb-3"
             style={{ fontSize: "clamp(11px, 0.9vw, 13px)", letterSpacing: "0.2em", color: "rgba(255,239,214,0.5)", fontFamily: "var(--font-geist-sans)" }}
           >
-            Signature Offering by Hueness
+            For New Products &amp; Redesigns
           </p>
           <h2
             className="font-black uppercase text-[#ffefd6] tracking-tight leading-[0.9] mb-4"
@@ -27,7 +27,7 @@ export default function SprintNowBanner() {
           <p
             style={{ fontSize: "clamp(14px, 1.1vw, 17px)", color: "rgba(255,239,214,0.55)", fontFamily: "var(--font-serif), 'IBM Plex Serif', Georgia, serif", fontStyle: "italic", maxWidth: "520px", lineHeight: 1.6 }}
           >
-            From UX audit to a fully coded prototype in 8–12 weeks. No static mockups. No guesswork.
+            Build a new product or redesign your existing one — from strategy to coded prototype in 8–12 weeks, without disrupting your current work.
           </p>
         </div>
 
