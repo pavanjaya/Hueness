@@ -3,11 +3,13 @@
 import Image from "next/image";
 
 const logos = [
-  { name: "Adobe",    src: "/clients/adobe.svg",    w: 133, h: 48 },
-  { name: "Stripe",   src: "/clients/stripe.svg",   w: 80,  h: 48 },
-  { name: "Alphanso", src: "/clients/alphanso.svg", w: 220, h: 63 },
-  { name: "JustDo",   src: "/clients/justdo.svg",   w: 216, h: 52 },
-  { name: "Hiration", src: "/clients/hiration.svg", w: 174, h: 35 },
+  { name: "Adobe",         src: "/clients/adobe.svg",          w: 133, h: 48 },
+  { name: "Stripe",        src: "/clients/stripe.svg",         w: 80,  h: 48 },
+  { name: "Alphanso",      src: "/clients/alphanso.svg",       w: 220, h: 63 },
+  { name: "JustDo",        src: "/clients/justdo.svg",         w: 216, h: 52 },
+  { name: "Hiration",      src: "/clients/hiration.svg",       w: 174, h: 35 },
+  { name: "IIM Bangalore", src: "/clients/iim-bangalore.svg",  w: 300, h: 230 },
+  { name: "Orient Electric", src: "/clients/orient-electric.svg", w: 377, h: 137 },
 ];
 
 export default function ClientStrip() {
