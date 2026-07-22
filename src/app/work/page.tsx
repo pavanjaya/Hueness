@@ -66,64 +66,23 @@ export default function WorkPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-12">
-          {(projects as Project[]).map((p, i) =>
-            p.image ? (
-              /* Image card — matches homepage FeaturedWork style */
-              <div key={i} className="group cursor-pointer flex flex-col">
-                <div className="relative w-full overflow-hidden" style={{ height: 320, background: p.color }}>
+          {(projects as Project[]).map((p, i) => (
+            <div key={i} className="group cursor-pointer flex flex-col">
+              <div className="relative w-full overflow-hidden" style={{ height: 300, background: p.color }}>
+                {p.image && (
                   <Image src={p.image} alt={p.client} fill className="object-cover transition-transform duration-700 group-hover:scale-105" sizes="33vw" />
-                </div>
-                <div className="pt-4">
-                  <p className="font-normal text-[#2d2e38] leading-snug" style={{ fontSize: "clamp(16px, 1.4vw, 20px)", fontFamily: "var(--font-geist-sans)" }}>
-                    {p.client}
-                  </p>
-                  <p className="text-[rgba(45,46,56,0.5)] mt-1" style={{ fontSize: "clamp(11px, 0.9vw, 13px)", fontFamily: "var(--font-geist-sans)" }}>
-                    {p.title}
-                  </p>
-                </div>
+                )}
               </div>
-            ) : (
-              /* Text card — colored block */
-              <div
-                key={i}
-                className="group relative overflow-hidden cursor-pointer"
-                style={{ backgroundColor: p.color }}
-              >
-                <div className="p-8 min-h-[280px] flex flex-col justify-between">
-                  <div className="flex items-start justify-between">
-                    <span
-                      className={`text-xs font-semibold uppercase tracking-widest px-3 py-1.5 ${
-                        p.dark ? "bg-white/10 text-[#ffefd6]" : "text-[rgba(45,46,56,0.55)]"
-                      }`}
-                      style={{ borderRadius: "50px", border: p.dark ? "1px solid rgba(255,239,214,0.2)" : "1px solid rgba(45,46,56,0.15)" }}
-                    >
-                      {p.vertical}
-                    </span>
-                    <ArrowUpRight
-                      size={18}
-                      className={`group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform ${
-                        p.dark ? "text-white/30 group-hover:text-[#ffefd6]" : "text-[rgba(45,46,56,0.3)] group-hover:text-[#fa9173]"
-                      }`}
-                    />
-                  </div>
-                  <div>
-                    <p className={`text-xs mb-2 ${p.dark ? "text-white/50" : "text-[rgba(45,46,56,0.45)]"}`}>
-                      {p.industry} · {p.location}
-                    </p>
-                    <h3
-                      className={`text-xl font-semibold leading-snug ${p.dark ? "text-[#ffefd6]" : "text-[#2d2e38]"}`}
-                      style={{ fontFamily: "var(--font-serif),'IBM Plex Serif',Georgia,serif" }}
-                    >
-                      {p.title}
-                    </h3>
-                    <p className={`text-sm mt-1 font-medium ${p.dark ? "text-white/50" : "text-[rgba(45,46,56,0.45)]"}`}>
-                      {p.client}
-                    </p>
-                  </div>
-                </div>
+              <div className="pt-4">
+                <p className="font-normal text-[#2d2e38] leading-snug" style={{ fontSize: "clamp(16px, 1.4vw, 20px)", fontFamily: "var(--font-geist-sans)" }}>
+                  {p.client}
+                </p>
+                <p className="text-[rgba(45,46,56,0.5)] mt-1" style={{ fontSize: "clamp(11px, 0.9vw, 13px)", fontFamily: "var(--font-geist-sans)" }}>
+                  {p.title}
+                </p>
               </div>
-            )
-          )}
+            </div>
+          ))}
         </div>
       </div>
     </div>
