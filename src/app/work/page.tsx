@@ -33,15 +33,15 @@ export default function WorkPage() {
     <div style={{ paddingTop: "88px" }}>
       <div className="px-8 md:px-14 xl:px-20 py-20">
         <div className="mb-16">
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#fa9173] mb-4">Selected Work</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#fa9173] mb-4" style={{ fontFamily: "var(--font-geist-sans)" }}>Selected Work</p>
           <h1
-            className="font-black uppercase text-[#2d2e38] tracking-tight leading-[0.88] mb-6"
-            style={{ fontSize: "clamp(56px,8vw,120px)", fontFamily: "var(--font-display),'Barlow Condensed',Arial,sans-serif" }}
+            className="font-black text-[#2d2e38] tracking-tight leading-[0.92] mb-6"
+            style={{ fontSize: "clamp(48px,7vw,104px)", fontFamily: "var(--font-geist-sans)" }}
           >
-            Work that speaks.
+            Brands built.<br />Products shipped.<br />Growth driven.
           </h1>
-          <p className="text-[rgba(45,46,56,0.55)] text-lg max-w-xl leading-relaxed" style={{ fontFamily: "var(--font-serif),'IBM Plex Serif',Georgia,serif", fontStyle: "italic" }}>
-            From brand identities to AI-powered products — every project is a story of bold thinking and purposeful execution.
+          <p className="text-[rgba(45,46,56,0.55)] max-w-xl leading-relaxed" style={{ fontSize: "clamp(15px,1.2vw,18px)", fontFamily: "var(--font-serif),'IBM Plex Serif',Georgia,serif", fontStyle: "italic" }}>
+            8 years of work across branding, digital experience, technology, products and marketing — for ambitious businesses that chose not to settle.
           </p>
         </div>
 
