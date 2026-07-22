@@ -16,7 +16,7 @@ export default function SprintNowBanner() {
             className="font-semibold uppercase mb-3"
             style={{ fontSize: "clamp(11px, 0.9vw, 13px)", letterSpacing: "0.2em", color: "rgba(255,239,214,0.5)", fontFamily: "var(--font-geist-sans)" }}
           >
-            End-to-End Product Sprint — New Builds &amp; Redesigns
+            End-to-End Product Sprint
           </p>
           <h2
             className="font-black uppercase text-[#ffefd6] tracking-tight leading-[0.9] mb-4"
@@ -27,7 +27,7 @@ export default function SprintNowBanner() {
           <p
             style={{ fontSize: "clamp(14px, 1.1vw, 17px)", color: "rgba(255,239,214,0.55)", fontFamily: "var(--font-serif), 'IBM Plex Serif', Georgia, serif", fontStyle: "italic", maxWidth: "520px", lineHeight: 1.6 }}
           >
-            From strategy and design to a fully coded product — we run the entire process in 8–12 weeks, without disrupting your ongoing work.
+            Whether you're launching something new or rebuilding what exists — we run the entire product process, from strategy and design to a fully coded product, in 8–12 weeks without disrupting your ongoing work.
           </p>
         </div>
 
