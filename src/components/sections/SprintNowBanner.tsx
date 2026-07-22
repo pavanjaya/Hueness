@@ -16,7 +16,7 @@ export default function SprintNowBanner() {
             className="font-semibold uppercase mb-3"
             style={{ fontSize: "clamp(11px, 0.9vw, 13px)", letterSpacing: "0.2em", color: "rgba(255,239,214,0.5)", fontFamily: "var(--font-geist-sans)" }}
           >
-            End-to-End Product Sprint
+            End-to-End Product Sprint — New Builds &amp; Redesigns
           </p>
           <h2
             className="font-black uppercase text-[#ffefd6] tracking-tight leading-[0.9] mb-4"
