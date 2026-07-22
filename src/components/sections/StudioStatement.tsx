@@ -5,6 +5,7 @@ const stats = [
   { value: 8,   suffix: "+", label: "Years of\nexperience" },
   { value: 50,  suffix: "+", label: "Brands\nbuilt" },
   { value: 4,   suffix: "",  label: "Service\nverticals" },
+  { value: 200, suffix: "+", label: "Clients\nserved" },
 ];
 
 export default function StudioStatement() {
