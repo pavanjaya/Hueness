@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Work",
@@ -19,7 +20,11 @@ const projects = [
   { title: "Social Review Platform UX", client: "LaunchX Labs", vertical: "Tech", industry: "Information & Internet", location: "Bengaluru", color: "#9ee2d2" },
   { title: "Job Seeker Platform UX Strategy", client: "CTGT / MyStory", vertical: "Tech", industry: "HRTech", location: "Pune", color: "#ffefd6" },
   { title: "AI-Powered Facial Hair Styler", client: "Groomré", vertical: "Products", industry: "Lifestyle", location: "In-House", color: "#323462", dark: true },
+  { title: "Brand Identity for a Folk-Inspired Lifestyle Brand", client: "Folklorez", vertical: "Design", industry: "Lifestyle & Culture", location: "India", color: "#3d4a3a", dark: true, image: "/projects/folklorez.png" },
+  { title: "Brand Identity for a Premium Lifestyle & Dining Brand", client: "Bon Vivant", vertical: "Design", industry: "Lifestyle & Dining", location: "India", color: "#2d2e38", dark: true, image: "/projects/bon-vivant.png" },
 ];
+
+type Project = { title: string; client: string; vertical: string; industry: string; location: string; color: string; dark?: boolean; image?: string };
 
 const verticalFilters = ["All", "Design", "Tech", "Marketing", "Products"];
 
@@ -61,12 +66,17 @@ export default function WorkPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {projects.map((p, i) => (
+          {(projects as Project[]).map((p, i) => (
             <div
               key={i}
               className="group relative overflow-hidden cursor-pointer"
               style={{ backgroundColor: p.color }}
             >
+              {p.image && (
+                <div className="relative w-full overflow-hidden" style={{ height: 240 }}>
+                  <Image src={p.image} alt={p.title} fill className="object-cover transition-transform duration-700 group-hover:scale-105" sizes="33vw" />
+                </div>
+              )}
               <div className="p-8 min-h-[280px] flex flex-col justify-between">
                 <div className="flex items-start justify-between">
                   <span
