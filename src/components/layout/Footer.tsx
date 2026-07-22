@@ -22,7 +22,7 @@ const company = [
 export default function Footer() {
   return (
     <footer style={{ background: "#fffef9", borderTop: "1px solid rgba(45,46,56,0.08)" }}>
-      <div className="px-8 md:px-14 xl:px-20 py-20 md:py-28">
+      <div className="px-8 md:px-14 xl:px-20 pt-20 pb-8 md:pt-28 md:pb-10">
 
         {/* Outer: left col (logo + illustration) | right col (nav + contact) */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-0">
