@@ -36,7 +36,7 @@ export default function WorkPage() {
           <p className="text-xs font-semibold uppercase tracking-widest text-[#fa9173] mb-4" style={{ fontFamily: "var(--font-geist-sans)" }}>Work</p>
           <h1
             className="font-black uppercase text-[#2d2e38] tracking-tight leading-[0.88] mb-6"
-            style={{ fontSize: "clamp(56px,9vw,140px)", fontFamily: "var(--font-geist-sans)" }}
+            style={{ fontSize: "clamp(40px, 5.5vw, 88px)", fontFamily: "var(--font-geist-sans)" }}
           >
             Brands built.<br />Products shipped.<br />Growth driven.
           </h1>
