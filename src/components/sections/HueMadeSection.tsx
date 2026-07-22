@@ -71,12 +71,12 @@ export default function HueMadeSection() {
         </div>
 
         {/* Products — logos inline, no status tags */}
-        <div className="flex items-center gap-10 flex-wrap">
+        <div className="flex items-center gap-14 flex-wrap">
           {products.map((p, i) => (
             <Link
               key={i}
               href={p.href}
-              className="opacity-60 hover:opacity-100 transition-opacity"
+              className="hover:opacity-70 transition-opacity"
             >
               {p.logo}
             </Link>
@@ -87,8 +87,8 @@ export default function HueMadeSection() {
         <div className="md:ml-auto shrink-0">
           <Link
             href="/products"
-            className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#2d2e38] hover:text-[#fa9173] transition-colors"
-            style={{ fontFamily: "var(--font-geist-sans)" }}
+            className="text-[#2d2e38] hover:text-[#fa9173] transition-colors"
+            style={{ fontSize: "14px", fontFamily: "var(--font-serif)", fontStyle: "italic" }}
           >
             Explore HueMade →
           </Link>
