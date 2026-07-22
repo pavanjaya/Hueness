@@ -116,7 +116,6 @@ export default function Navbar() {
           {/* Services mega-menu */}
           <li ref={servicesRef} className="relative">
             <button
-              onMouseEnter={() => setServicesOpen(true)}
               onClick={() => setServicesOpen(!servicesOpen)}
               className={`nav-link flex items-center gap-1 text-[20px] font-medium text-[#2d2e38] ${
                 isServicesActive || servicesOpen ? "active" : ""
@@ -144,7 +143,6 @@ export default function Navbar() {
                   document.body
                 )}
               <div
-                onMouseLeave={() => setServicesOpen(false)}
                 className="fixed left-0 right-0 px-8 md:px-14 xl:px-20 py-12 z-50"
                 style={{
                   top: scrolled ? "68px" : "88px",
