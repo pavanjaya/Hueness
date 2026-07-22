@@ -41,7 +41,7 @@ export default function WorkPage() {
             Brands built.<br />Products shipped.<br />Growth driven.
           </h1>
           <p className="text-[rgba(45,46,56,0.55)] max-w-xl leading-relaxed" style={{ fontSize: "clamp(15px,1.2vw,18px)", fontFamily: "var(--font-serif),'IBM Plex Serif',Georgia,serif", fontStyle: "italic" }}>
-            8 years of work across branding, digital experience, technology, products and marketing — for ambitious businesses that chose not to settle.
+            Work across branding, digital experience, technology, products and marketing — for ambitious businesses that chose not to settle.
           </p>
         </div>
 
