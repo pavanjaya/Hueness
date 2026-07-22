@@ -6,7 +6,7 @@ export default function SprintNowBanner() {
     <Link
       href="/sprint-now"
       className="group block w-full"
-      style={{ background: "#323462" }}
+      style={{ background: "#3E3F83" }}
     >
       <div className="px-8 md:px-14 xl:px-20 py-14 md:py-16 flex items-center justify-between gap-10">
 
