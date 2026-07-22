@@ -16,8 +16,8 @@ export default function Home() {
       <StudioStatement />
       <FeaturedWork />
       <ServicesSection />
-      <HueMadeSection />
       <SprintNowBanner />
+      <HueMadeSection />
       <InsightsSection />
       <CTA />
     </>
