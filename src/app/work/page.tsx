@@ -65,7 +65,7 @@ export default function WorkPage() {
           ))}
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-7 gap-y-12">
           {(projects as Project[]).map((p, i) => (
             <div key={i} className="group cursor-pointer flex flex-col">
               <div className="relative w-full overflow-hidden" style={{ height: 300, background: p.color }}>
