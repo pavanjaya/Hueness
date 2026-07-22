@@ -27,7 +27,7 @@ export default function SprintNowBanner() {
           <p
             style={{ fontSize: "clamp(14px, 1.1vw, 17px)", color: "rgba(255,239,214,0.55)", fontFamily: "var(--font-serif), 'IBM Plex Serif', Georgia, serif", fontStyle: "italic", maxWidth: "520px", lineHeight: 1.6 }}
           >
-            Whether you're launching something new or rebuilding what exists — we run the entire product process, from strategy and design to a fully coded product, in 8–12 weeks without disrupting your ongoing work.
+            Whether you're launching something new or rebuilding what exists — we run the entire product process as a parallel sprint, from strategy and design to a fully coded product, in 8–12 weeks without disrupting your ongoing work.
           </p>
         </div>
 
