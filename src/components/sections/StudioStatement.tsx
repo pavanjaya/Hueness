@@ -24,9 +24,7 @@ export default function StudioStatement() {
             fontWeight: 400,
           }}
         >
-          We are a strategic partner to our clients — helping businesses ideate, design, build and scale exceptional brands, products and growth systems from strategy through execution.
-          <br /><br />
-          From the first conversation to the final launch, we work across branding, digital experience, technology, products and marketing — so you never have to stitch together five different agencies to build one great business.
+          We are a strategic partner to our clients—helping businesses ideate, design, build and scale exceptional brands, products and growth systems from strategy through execution. From the first conversation to the final launch, we help ambitious businesses move faster, make better decisions and build what truly matters.
         </p>
       </RevealOnScroll>
 
