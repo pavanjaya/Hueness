@@ -5,29 +5,19 @@ import { useState } from "react";
 
 const services = [
   {
-    title: "Digital Experience",
-    href: "/design",
-    desc: "UX/UI design, web design and digital product design — crafting experiences that feel intuitive and look exceptional.",
-  },
-  {
-    title: "Technology",
-    href: "/tech",
-    desc: "Scalable web and mobile products, SaaS platforms and AI-powered solutions built for performance and growth.",
-  },
-  {
-    title: "Products",
-    href: "/tech",
-    desc: "We partner with founders and businesses to design, engineer and launch digital products from zero to one.",
-  },
-  {
     title: "Branding",
     href: "/design",
     desc: "Brand identity, visual systems, packaging and guidelines — everything that makes your brand recognisable, consistent and memorable.",
   },
   {
-    title: "Marketing",
-    href: "/marketing",
-    desc: "Data-led campaigns, performance marketing, content strategy and SEO that attract, engage and convert.",
+    title: "Digital Experience",
+    href: "/design",
+    desc: "UX/UI design, web design and digital product design — crafting experiences that feel intuitive and look exceptional.",
+  },
+  {
+    title: "HueMade",
+    href: "/products",
+    desc: "In-house digital products designed and built by Hueness — tools, platforms and experiences we believe the world needs.",
   },
 ];
 
@@ -67,7 +57,7 @@ export default function ServicesSection() {
               zIndex: 1,
             }}
           >
-            We build better businesses by creating joyful digital ideas, products and experiences.
+            We shape brands and experiences that move people — from identity to interface.
           </p>
 
           {/* Animated geometric shapes */}

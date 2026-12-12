@@ -2,9 +2,9 @@ import Link from "next/link";
 import RevealOnScroll from "@/components/ui/RevealOnScroll";
 
 const stats = [
-  { value: 8,   suffix: "+", label: "Years of\nexperience" },
-  { value: 5,   suffix: "",  label: "Integrated\nServices" },
-  { value: 200, suffix: "+", label: "Projects\nDelivered" },
+  { value: 7,   suffix: "+", label: "Years of\nexperience" },
+  { value: 2,   suffix: "",  label: "Design\nDisciplines" },
+  { value: 150, suffix: "+", label: "Projects\nDelivered" },
 ];
 
 export default function StudioStatement() {
@@ -24,7 +24,7 @@ export default function StudioStatement() {
             fontWeight: 400,
           }}
         >
-          We are a strategic partner to our clients—helping businesses ideate, design, build and scale exceptional brands, products and growth systems from strategy through execution. From the first conversation to the final launch, we help ambitious businesses move faster, make better decisions and build what truly matters.
+          We are a design and innovation studio — helping brands find their voice, shape their identity, and create experiences that resonate. From the first strategy session to the final pixel, we turn ambitious ideas into design that endures.
         </p>
       </RevealOnScroll>
 

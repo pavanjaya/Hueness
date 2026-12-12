@@ -8,25 +8,17 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 
 const services = {
-  "Digital Experience": {
-    href: "/design",
-    items: ["UX / UI Design", "Web Design", "Product Design", "Design Systems", "Motion Design"],
-  },
-  Technology: {
-    href: "/tech",
-    items: ["Web & Mobile Development", "SaaS Development", "AI Solutions", "Product Engineering", "API & Integrations"],
-  },
-  Products: {
-    href: "/tech",
-    items: ["MVP Development", "Product Strategy", "Zero to One Builds", "SaaS Products", "AI-Powered Apps"],
-  },
   Branding: {
     href: "/design",
     items: ["Brand Identity", "Visual Systems", "Packaging Design", "Brand Guidelines", "Art Direction"],
   },
-  Marketing: {
-    href: "/marketing",
-    items: ["Brand Marketing", "Growth Marketing", "Performance Marketing", "Content Marketing", "SEO & Analytics"],
+  "Digital Experience": {
+    href: "/design",
+    items: ["UX / UI Design", "Web Design", "Product Design", "Design Systems", "Motion Design"],
+  },
+  HueMade: {
+    href: "/products",
+    items: ["In-house Products", "Design Tools", "Digital Platforms"],
   },
 };
 
@@ -50,7 +42,6 @@ function ServiceIcon({ name }: { name: string }) {
 }
 
 const navLinks: { label: string; href: string }[] = [
-  { label: "Programs", href: "/sprint-now" },
   { label: "HueMade", href: "/products" },
   { label: "Work", href: "/work" },
   { label: "About", href: "/studio-page" },
