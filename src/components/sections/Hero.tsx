@@ -3,10 +3,11 @@
 import React, { useEffect, useRef } from "react";
 
 const lines = [
-  "Design that",
-  "makes brands",
-  "impossible",
-  "to ignore.",
+  "From strategy",
+  "to scale, we help",
+  "businesses build",
+  "exceptional",
+  "brands & products.",
 ];
 
 export default function Hero() {

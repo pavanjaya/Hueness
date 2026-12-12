@@ -4,6 +4,7 @@ import FeaturedWork from "@/components/sections/FeaturedWork";
 import StudioStatement from "@/components/sections/StudioStatement";
 import ServicesSection from "@/components/sections/ServicesSection";
 import InsightsSection from "@/components/sections/InsightsSection";
+import SprintNowBanner from "@/components/sections/SprintNowBanner";
 import HueMadeSection from "@/components/sections/HueMadeSection";
 import CTA from "@/components/sections/CTA";
 
@@ -15,6 +16,7 @@ export default function Home() {
       <StudioStatement />
       <FeaturedWork />
       <ServicesSection />
+      <SprintNowBanner />
       <HueMadeSection />
       <InsightsSection />
       <CTA />
